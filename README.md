@@ -1,0 +1,1 @@
+# spatial-hash-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 spatial_hash.py\n```\n
